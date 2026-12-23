@@ -1,5 +1,6 @@
 {
   "extends": "@modbros/widget-pack-tooling/tsconfig.json",
-  "include": [],
-  "files": []
+  "include": [
+    "src"
+  ]
 }

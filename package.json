@@ -15,15 +15,13 @@
     "format:check": "oxfmt --check src"
   },
   "devDependencies": {
-    "@modbros/dashboard-cli": "^2.0.0",
-    "@types/react": "19.3.0",
-    "eslint": "^9.23.0",
-    "prettier": "2.6.2",
-    "@modbros/widget-pack-tooling": "^1.1.0",
+    "@modbros/dashboard-cli": "^2.1.0",
+    "@modbros/widget-pack-tooling": "^2.0.0",
     "@types/lodash-es": "4.17.12",
-    "typescript": "6.0.3",
-    "oxlint": "1.92.0",
-    "oxfmt": "0.75.0"
+    "@types/react": "19.3.4",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@modbros/dashboard-core": "^2.0.0",
@@ -97,7 +95,6 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-spring": "10.0.4",
-    "recoil": "0.7.7",
-    "styled-components": "6.6.0"
+    "styled-components": "6.7.0"
   }
 }
